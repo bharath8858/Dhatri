@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="classes" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="classes" name="Test(failed)">
+    <classes>
+      <class name="Script.Ajay">
+        <methods>
+          <include name="afterClass"/>
+          <include name="money" invocation-numbers="0 4 6 7 8 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148"/>
+          <include name="afterMethod"/>
+          <include name="beforeMethosd"/>
+          <include name="openingBrowser"/>
+        </methods>
+      </class> <!-- Script.Ajay -->
+      <class name="Script.Bharath">
+        <methods>
+          <include name="afterClass"/>
+          <include name="afterMethod"/>
+          <include name="money" invocation-numbers="1 3 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149"/>
+          <include name="beforeMethosd"/>
+          <include name="openingBrowser"/>
+        </methods>
+      </class> <!-- Script.Bharath -->
+      <class name="Script.Shop">
+        <methods>
+          <include name="afterClass"/>
+          <include name="money" invocation-numbers="5 17 55 100 119 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148"/>
+          <include name="afterMethod"/>
+          <include name="beforeMethosd"/>
+          <include name="openingBrowser"/>
+        </methods>
+      </class> <!-- Script.Shop -->
+      <class name="Script.Execution">
+        <methods>
+          <include name="afterClass"/>
+          <include name="afterMethod"/>
+          <include name="beforeMethosd"/>
+          <include name="openingBrowser"/>
+          <include name="money" invocation-numbers="4 24 53 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148"/>
+        </methods>
+      </class> <!-- Script.Execution -->
+      <class name="Script.Aravind">
+        <methods>
+          <include name="afterClass"/>
+          <include name="money" invocation-numbers="4 9 62 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148"/>
+          <include name="afterMethod"/>
+          <include name="beforeMethosd"/>
+          <include name="openingBrowser"/>
+        </methods>
+      </class> <!-- Script.Aravind -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
